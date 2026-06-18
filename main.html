@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Angela | Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <div class="blob"></div>
+
+    <header>
+        <nav>
+            <div class="logo">My Portfolio</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <a href="#contact" class="work-btn">Let's Work →</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="tag">✨ Building Better Digital Spaces</p>
+
+                <h1>
+                    Hello, I'm <span>Maria Angela M. Lorena</span>
+                </h1>
+                
+                <h2>
+                    Welcome to My Portfolio!
+                </h2>
+
+                <p>
+                    Computer Science Undergraduate ✦ Powered by curiosity,
+                    caffeine, and Ctrl + Z.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn">Explore More</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/logo.jpg" alt="Logo">
+            </div>
+        </section>
+
+    <!-- About Me Section -->
+        <section id="about" class="about">
+
+            <div class="section-intro">
+                <p class="section-tag">Who am I?</p>
+                <h2>About Me</h2>
+                <p class="section-subtitle">
+                    An Iskolar ng Bayan pursuing Computer Science, specialized in turning "I have an idea" into "I have a compiler error—but I'll fix it."
+                </p>
+            </div>
+
+   
+            <div class="about-photo-wrapper">
+                <img src="images/about-me.png" alt="Angela's Photo" class="about-photo">
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card about-profile">
+                    <h3>Personal Background</h3>
+                    <p style="text-align: justify;">
+                        Hello! I am Angela, a Computer Science undergraduate in Polytechinic University of the Philippines,
+                        who is always been curious on how the technology work. I enjoy learning new skills,
+                        designing prototype, and creating projects that improve my knowledge in the techonology field. I believe that continuous learning is the key to personal
+                        and professional growth.I am will to learn experiences and lessons that will help me to expand my understanding about certain tasks. </p>
+
+                    <p style="text-align: justify;">I will always do it <i>scared</i>.</p> 
+
+                    <div class="pill-list">
+                        <span>Adaptive Learner</span>
+                        <span>Creative</span>
+                        <span>Problem Solver</span>
+                        <span>Growth-Oriented</span>
+                    </div>
+                </div>
+
+                <div class="about-card about-education">
+                    <h3>Education</h3>
+
+                    <div class="edu-buttons">
+                        <button class="edu-btn" onclick="showEdu('college')">College</button>
+                        <button class="edu-btn" onclick="showEdu('highschool')">High School</button>
+                        <button class="edu-btn" onclick="showEdu('elementary')">Elementary</button>
+                    </div>
+
+                    <div id="college" class="edu-content">
+                        <h4>Polytechnic University of the Philippines</h4>
+                        <p>2023 - Present | Bachelor of Science in Computer Science</p>
+                    </div>
+
+                    <div id="highschool" class="edu-content" style="display:none;">
+                        <h4>Moonwalk National High School</h4>
+                        <p>2021 - 2023 | Science, Technology, Engineering and Mathematics</p>
+                        <p>2015 - 2021 | Junior High Completer</p>
+                    </div>
+
+                    <div id="elementary" class="edu-content" style="display:none;">
+                        <h4>San Agustin Elementary School</h4>
+                        <p>2010 - 2015 | Elementary Graduate</p>
+                    </div>
+
+                </div>
+
+                <div class="about-card about-interests">
+                    <h3>Hobbies & Interests</h3>
+                    <ul class="genz-list">
+                        <li>Web development with personality</li>
+                        <li>Designing clean, playful interfaces</li>
+                        <li>Walking, journaling and zoning out</li>
+                        <li>Thrifting clothes</li>
+                        <li>People watching while drinking coffee</li>
+                        <li>Listening to music while coding</li>
+                        <li>Playing guitar and ukulele</li>
+                    </ul>
+                </div>
+
+                <div class="about-card about-goals">
+                    <h3>Goals & Ambitions</h3>
+                    <ol class="goal-list">
+                        <li>Graduate with a degree in Computer Science.</li>
+                        <li>Become a skilled Software or Web Developer.</li>
+                        <li>Build innovative and useful applications.</li>
+                        <li>Learn new technologies and languages fast.</li>
+                        <li>Work on projects that make a positive impact.</li>
+                        <li>To understand myself more and to learn more lessons and perspectives.</li>
+                    </ol>
+                </div>
+
+            </div>
+
+        </section>
+
+    <!-- Skills Section -->
+        <section id="skills" class="skills">
+
+            <div class="section-intro">
+                <p class="section-tag">My Toolbox</p>
+                <h2>Skills Explorer</h2>
+                <p class="section-subtitle">
+                    Click a folder to explore different parts of my skill set.
+                </p>
+            </div>
+
+            <div class="desktop-window">
+
+                <div class="window-header">
+                    <div class="window-buttons">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p>My Skills Explorer</p>
+                </div>
+
+        <!-- Desktop Icons -->
+
+                <div class="desktop-icons">
+
+                  <div class="folder active" onclick="openFolder('frontend', this)">
+                    <div class="folder-icon"></div>
+                    <p>Frontend</p>
+                </div>
+
+                <div class="folder" onclick="openFolder('programming', this)">
+                    <div class="folder-icon"></div>
+                    <p>Programming</p>
+                </div>
+
+                <div class="folder" onclick="openFolder('design', this)">
+                    <div class="folder-icon"></div>
+                    <p>Design</p>
+                </div>
+
+                <div class="folder" onclick="openFolder('softskills', this)">
+                    <div class="folder-icon"></div>
+                    <p>Soft Skills</p>
+                </div>
+
+                <div class="folder" onclick="openFolder('productivity', this)">
+                    <div class="folder-icon"></div>
+                    <p>Productivity</p>
+                </div>
+
+                </div>
+
+        <!-- Folder Content -->
+
+                <div class="folder-display">
+
+            <!-- FRONTEND -->
+
+                    <div id="frontend" class="folder-panel active-panel">
+
+                        <h3>Frontend Development</h3>
+
+                        <div class="skill">
+                            <span>HTML</span>
+                            <div class="progress">
+                                <div class="fill" style="width:90%"></div>
+                            </div>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="skill">
+                            <span>CSS</span>
+                            <div class="progress">
+                                <div class="fill" style="width:65%"></div>
+                            </div>
+                            <span>65%</span>
+                        </div>
+
+                        <div class="skill">
+                            <span>JavaScript</span>
+                            <div class="progress">
+                                <div class="fill" style="width:30%"></div>
+                            </div>
+                            <span>30%</span>
+                        </div>
+
+                    </div>
+
+            <!-- PROGRAMMING -->
+
+                    <div id="programming" class="folder-panel">
+
+                        <h3>Programming Languages</h3>
+
+                        <table class="skill-table">
+
+                            <tr>
+                                <th>Language</th>
+                                <th>Level</th>
+                            </tr>
+
+                            <tr>
+                                <td>Java</td>
+                                <td>Learning</td>
+                            </tr>
+
+                            <tr>
+                                <td>Python</td>
+                                <td>Learning</td>
+                            </tr>
+
+                            <tr>
+                                <td>C++</td>
+                                <td>Intermediate</td>
+                            </tr>
+
+                        </table>
+
+                    </div>
+
+            <!-- DESIGN -->
+
+                    <div id="design" class="folder-panel">
+
+                        <h3>Design Tools</h3>
+
+                        <ul class="explorer-list">
+                            <li>Figma</li>
+                            <li>Canva</li>
+                            <li>Wireframing</li>
+                            <li>UI Mockups</li>
+                            <li>Prototyping</li>
+                        </ul>
+
+                    </div>
+
+            <!-- SOFT SKILLS -->
+
+                    <div id="softskills" class="folder-panel">
+
+                    <h3>Soft Skills</h3>
+
+                    <div class="sticky-board">
+
+                        <div class="sticky-note note1">
+                            <span>🧩</span>
+                            <h4>Problem Solver</h4>
+                        </div>
+
+                        <div class="sticky-note note2">
+                            <span>🤝</span>
+                            <h4>Team Player</h4>
+                        </div>
+
+                        <div class="sticky-note note3">
+                            <span>💬</span>
+                            <h4>Communication</h4>
+                        </div>
+
+                        <div class="sticky-note note4">
+                            <span>🎨</span>
+                            <h4>Creativity</h4>
+                        </div>
+
+                        <div class="sticky-note note5">
+                            <span>📚</span>
+                            <h4>Continuous Learner</h4>
+                        </div>
+
+                        <div class="sticky-note note6">
+                            <span>🔄</span>
+                            <h4>Adaptability</h4>
+                        </div>
+
+                        <div class="sticky-note note7">
+                            <span>🎯</span>
+                            <h4>Attention to Detail</h4>
+                        </div>
+
+                        <div class="sticky-note note8">
+                            <span>⏰</span>
+                            <h4>Time Management</h4>
+                        </div>
+
+                        <div class="sticky-note note10">
+                            <span>🌱</span>
+                            <h4>Growth Mindset</h4>
+                        </div>
+
+                        <div class="sticky-note note11">
+                            <span>🚀</span>
+                            <h4>Initiative</h4>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            <!-- PRODUCTIVITY -->
+
+                   <div id="productivity" class="folder-panel">
+
+                    <h3>Digital Productivity & Technical Skills</h3>
+
+                    <div class="app-grid">
+
+                        <div class="app-icon">
+                            <div class="app-logo">📄</div>
+                            <p>Microsoft Word</p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">📊</div>
+                            <p>Microsoft Excel</p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">📽</div>
+                            <p>PowerPoint </p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">🎬</div>
+                            <p>Video Editing</p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">🛠</div>
+                            <p>Basic Troubleshooting</p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">📁</div>
+                            <p>File Management</p>
+                        </div>
+
+                        <div class="app-icon">
+                            <div class="app-logo">☁</div>
+                            <p>Google Workspace</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+        </section>
+
+
+    <!-- Gallery Section -->
+        <section id="gallery" class="classroom">
+
+            <div class="section-intro">
+                <p class="section-tag">Classroom Stream</p>
+                <h2>Activity Submissions</h2>
+                <p class="section-subtitle">
+                    Explore sample programs and activities made during my Computer Science journey.
+                </p>
+            </div>
+
+        <!-- POST 1 -->
+            <div class="class-post">
+                <div class="post-left">
+                    <div class="subject-dot"></div>
+                </div>
+
+                <div class="post-center">
+                    <h3>iAssist</h3>
+                    <p class="post-desc">
+                        Barangay Service Request System — a web-based application designed to make barangay service requests easier, convenient, and accessible for users.
+                    </p>
+                </div>
+
+                <div class="post-right">
+                    <a href="#photobook-iassist" class="attach-btn">View Photos</a>
+                </div>
+            </div>
+
+        <!-- POST 2 -->
+            <div class="class-post">
+                <div class="post-left">
+                    <div class="subject-dot"></div>
+                </div>
+
+                <div class="post-center">
+                    <h3>OptiBlocks</h3>
+                    <p class="post-desc">
+                        An optimized block puzzle game with AI-based decision-making that adapts to player skill level and enhances gameplay strategy.
+                    </p>
+                </div>
+
+                <div class="post-right">
+                    <a href="#photobook-optiblocks" class="attach-btn">View Photos</a>
+                </div>
+            </div>
+
+        <!-- POST 3 -->
+            <div class="class-post">
+                <div class="post-left">
+                    <div class="subject-dot"></div>
+                </div>
+
+                <div class="post-center">
+                    <h3>Principles of Programming Languages</h3>
+                    <p class="post-desc">
+                        Explored programming paradigms, syntax, and semantics by developing a simple compiler for lexical and syntactical analysis.
+                    </p>
+                </div>
+
+                <div class="post-right">
+                    <a href="#photobook-compiler" class="attach-btn">View Photos</a>
+                </div>
+            </div>
+
+        <!-- POST 4 -->
+            <div class="class-post">
+                <div class="post-left">
+                    <div class="subject-dot"></div>
+                </div>
+
+                <div class="post-center">
+                    <h3>Simple Website Activity</h3>
+                    <p class="post-desc">
+                        Created a responsive website using HTML and CSS with a focus on layout structure and responsive design principles.
+                    </p>
+                </div>
+
+                <div class="post-right">
+                    <a href="#photobook-website" class="attach-btn">View Photos</a>
+                </div>
+            </div>
+
+        </section>
+
+
+  
+        <!-- PHOTOBOOK: iAssist -->
+        <section id="photobook-iassist" class="photobook">
+            <h2>iAssist - Project Gallery</h2>
+            <div class="photobook-grid">
+
+                <img src="images/assist-1.png" alt="Log-in Page" onclick="openLightbox(this.src)">
+                <img src="images/assist-2.png" alt="Home Page" onclick="openLightbox(this.src)">
+                <img src="images/assist-3.png" alt="Admin Dashboard" onclick="openLightbox(this.src)">
+                <img src="images/assist-4.png" alt="Database" onclick="openLightbox(this.src)">
+
+            </div>
+        </section>
+
+        <!-- PHOTOBOOK: OptiBlocks -->
+        <section id="photobook-optiblocks" class="photobook">
+            <h2>OptiBlocks - Project Gallery</h2>
+            <div class="photobook-grid">
+
+                <img src="images/opti-1.png" alt="Homepage" onclick="openLightbox(this.src)">
+                <img src="images/opti-2.png" alt="Standard Play" onclick="openLightbox(this.src)">
+                <img src="images/opti-3.png" alt="AI-Assisted Play" onclick="openLightbox(this.src)">
+                <img src="images/opti-4.png" alt="AI Gameplay" onclick="openLightbox(this.src)">
+                <img src="images/opti-5.png" alt="GameOver" onclick="openLightbox(this.src)">
+
+            </div>
+        </section>
+
+        <!-- PHOTOBOOK: Compiler -->
+        <section id="photobook-compiler" class="photobook">
+            <h2>Compiler Project Gallery</h2>
+            <div class="photobook-grid">
+
+                <img src="images/lexical.png" alt="Lexical Analyzer" onclick="openLightbox(this.src)">
+                <img src="images/syntax.png" alt="Syntactical Analyzer" onclick="openLightbox(this.src)">
+
+            </div>
+        </section>
+
+        <!-- PHOTOBOOK: Website -->
+        <section id="photobook-website" class="photobook">
+            <h2>Website Activity Gallery</h2>
+            <div class="photobook-grid">
+
+                <img src="images/simpleact1.png" alt="Introduction" onclick="openLightbox(this.src)">
+                <img src="images/simpleact2.png" alt="Schedule Table" onclick="openLightbox(this.src)">
+                <img src="images/simpleact3.png" alt="Buttons and Contact Form" onclick="openLightbox(this.src)">
+
+            </div>
+        </section>
+
+        <!-- LIGHTBOX-->
+            <div id="lightbox" class="lightbox">
+                
+                <!-- X BUTTON -->
+                <button class="lightbox-close" onclick="closeLightbox()">×</button>
+
+                <img id="lightbox-img" alt="Preview">
+
+            </div>
+
+    <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <div class="section-intro">
+                <p class="section-tag">Let's Connect</p>
+                <h2>Contact Me</h2>
+                <p class="section-subtitle">
+                    Whether it's a project, collaboration, internship opportunity,
+                    or simply a friendly conversation, I'd love to hear from you.
+                </p>
+            </div>
+
+            <div class="contact-container">
+
+        <!-- Contact Information -->
+                <div class="name-info">
+                    
+                    <div class="info-card">
+                        <span>❓</span>
+                        <h3>I am</h3>
+                        <p>Maria Angela M. Lorena</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span>📩</span>
+                        <h3>Email</h3>
+                        <p>mariaangelamlorena@iskolarngbayan.pup.edu.ph</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span>📞</span>
+                        <h3>Phone</h3>
+                        <p>+63 906 261 3498</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span>📌</span>
+                        <h3>Location</h3>
+                        <p>Parañaque, Philippines</p>
+                    </div>
+
+                </div>
+
+        <!-- Contact Form -->
+                <div class="contact-form-card">
+
+                    <div class="message-header">
+
+                        <div class="window-buttons">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <p>New Message</p>
+
+                    </div>
+
+                    <form class="contact-form" onsubmit="submitMessage(event)">
+
+                        <input
+                            type="text"
+                            placeholder="Full Name"
+                            required
+                        >
+
+                        <input
+                            type="email"
+                            placeholder="Email Address"
+                            required
+                        >
+
+                        <textarea
+                            rows="6"
+                            placeholder="Message"
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="send-btn">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    <!-- Footer Section -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Angela's Lorena</h3>
+                    <p>Building better digital spaces with creativity and code.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="mailto:mariaangelamlorena@iskolarngbayan.pup.edu.ph">Email</a></li>
+                        <li><a href="tel:+639062613498">Phone</a></li>
+                        <li><a href="https://github.com/ajelya">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maria Angela M. Lorena. All rights reserved.</p>
+                <p>Web Development</p>
+            </div>
+        </footer>
+
+
+
+            <script>
+            // Dark mode toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const html = document.documentElement;
+
+            const currentTheme = localStorage.getItem('theme') || 'light';
+            html.setAttribute('data-theme', currentTheme);
+            updateThemeIcon(currentTheme);
+
+            themeToggle.addEventListener('click', () => {
+                const theme = html.getAttribute('data-theme');
+                const newTheme = theme === 'light' ? 'dark' : 'light';
+                html.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+                updateThemeIcon(newTheme);
+            });
+
+            function updateThemeIcon(theme) {
+                const icon = themeToggle.querySelector('.theme-icon');
+                icon.textContent = theme === 'light' ? '🌙' : '☀️';
+            }
+
+            function showEdu(id) {
+                // Hide all content
+                document.querySelectorAll('.edu-content').forEach(el => el.style.display = 'none');
+                // Show selected content
+                document.getElementById(id).style.display = 'block';
+            }
+
+            function openFolder(folderId, element){
+
+                document.querySelectorAll('.folder-panel').forEach(panel=>{
+                    panel.classList.remove('active-panel');
+                });
+
+                document.querySelectorAll('.folder').forEach(folder=>{
+                    folder.classList.remove('active');
+                });
+
+                document.getElementById(folderId)
+                    .classList.add('active-panel');
+
+                element.classList.add('active');
+            }
+
+                function submitMessage(event){
+
+                    event.preventDefault();
+
+                    alert("Thank you for contacting me!");
+
+                    document.querySelector(".contact-form").reset();
+                }
+
+
+                function openLightbox(src) {
+                const lightbox = document.getElementById("lightbox");
+                const img = document.getElementById("lightbox-img");
+
+                img.src = src;
+                lightbox.style.display = "flex";
+
+                setTimeout(() => {
+                    lightbox.classList.add("show");
+                }, 10);
+            }
+
+            function closeLightbox() {
+                const lightbox = document.getElementById("lightbox");
+
+                lightbox.classList.remove("show");
+
+                setTimeout(() => {
+                    lightbox.style.display = "none";
+                }, 200);
+            }
+            </script>
+    </body>
+</html>
